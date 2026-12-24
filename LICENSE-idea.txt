@@ -16,7 +16,7 @@
 organization (the Creator of the license, Via est Unitas, DBA: Veu) cannot legally  
   violate any rights whatsoever or change the license code without legal action.    
  This is to prohibit the Developers who write code in VFL3.X from being allowed to  
-  be openlycruel (limiting the rights) of you as the Consumer, whether affiliated   
+  be openly cruel (limiting the rights) of you as the Consumer, whether affiliated   
  with Us or not. This is also to protect the rights of you, the Consumer, whom of   
                      which is using VFL3-licensed material.                         
 
@@ -154,5 +154,3 @@ clone this repository and ask Artificial Intelligence to assist you in developme
                    is the official last sentence in this license.                   
                                                                                     
 ====================================================================================
-                                                                                    
-
