@@ -1,5 +1,5 @@
 ====================================================================================
-VIA EST UNITAS FREE SOURCE LICENSE 3.0
+VIA EST UNITAS FREE SOURCE LICENSE 3.0 (VFL3.0)
 Copyright (c) 2027 Via est Unitas
 
 The following License was made in the United States of America but the Developer 
@@ -20,12 +20,12 @@ with Us or not. This is also to protect the rights of you, the Consumer, whom of
 which is using VFL3-licensed material.
 
 ====================================================================================
-TABLE OF CONTENTS                                          LINE NUMBER
+TABLE OF CONTENTS                                                        LINE NUMBER
 
-1 Consumer Duties   .   .   .   .   .   .   .   .   .   .   .   .   32
-2 Consumer Abilities    .   .   .   .   .   .   .   .   .   .   .   68
-3 Developer Duties  .   .   .   .   .   .   .   .   .   .   .   .   85
-E End of License    .   .   .   .   .   .   .   .   .   .   .   .  136
+1 Consumer Duties   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .     32
+2 Consumer Abilities    .   .   .   .   .   .   .   .   .   .   .   .   .   .     68
+3 Developer Duties  .   .   .   .   .   .   .   .   .   .   .   .   .   .   .     85
+E End of License    .   .   .   .   .   .   .   .   .   .   .   .   .   .   .    136
 
 ====================================================================================
 
