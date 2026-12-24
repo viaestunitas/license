@@ -142,6 +142,8 @@ clone this repository and ask Artificial Intelligence to assist you in developme
                         loophole and a violation of 3§4.IV.                         
 
 
+====================================================================================
+
                                       EPILOGUE                                      
    Overall this is meant to be a license that ensures full open arms toward new     
   developers, new coders and new dreamers. This license does that by allowing this  
