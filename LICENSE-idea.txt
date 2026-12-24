@@ -25,8 +25,8 @@ TABLE OF CONTENTS                                                        LINE NU
 
 1 Consumer Duties   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .     33
 2 Consumer Abilities    .   .   .   .   .   .   .   .   .   .   .   .   .   .     73
-3 Developer Duties  .   .   .   .   .   .   .   .   .   .   .   .   .   .   .     90
-E End of License    .   .   .   .   .   .   .   .   .   .   .   .   .   .   .    156
+3 Developer Duties  .   .   .   .   .   .   .   .   .   .   .   .   .   .   .     98
+E End of License    .   .   .   .   .   .   .   .   .   .   .   .   .   .   .    167
 
 ====================================================================================
                                                                                     
