@@ -80,7 +80,15 @@ Purchasing this licensed Software may require advisory to the Developers to pick
 different License, and that Intellectual Property and Copyright are not violated by 
 you. We also have the Veu Commercial License (VCL3) which could be used instead if  
                              that is indeed the case.                               
-                                                                                    
+
+ This means that if you license Software as VFL3, you cannot sell it for a Price.   
+You can in this order relicense the Software to a more commercial License or EULA,  
+ and then sell it, but you cannot sell VFL3 material and should not be allowed to   
+ purchase VFL3 material. This is simply to allow and encourage taking the Software  
+   apart and learning every branch of code it has. The VFL3 encourages you to re-   
+license this Software to your needs if not met by this License; some other licenses 
+                      don't give you that freedom to do that.                       
+                                                                                      
  As a specialized Example for added emphasis, you the Consumer are also allowed to  
 clone this repository and ask Artificial Intelligence to assist you in development  
                          and advancement for this Software.                         
