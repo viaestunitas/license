@@ -150,7 +150,8 @@ Software is still protected in terms of copyright and IP but not to
 code necessarily, unless that fades into patent infringement, and this <br>
 extends to the purpose of the code provided to the Consumer, of which <br>
 the Developer must not claim that inspired or remixed software made by <br> 
-the Consumer was made by the Developer.
+the Consumer was made by the Developer. This is subject to the Consumer <br> 
+Duty 1§1A and 1§1Ai, which you the Developer also have to follow.
                                                                                     
 ### 4iv                                         
 If a Consumer files a patent infringement violation to your Software,        
