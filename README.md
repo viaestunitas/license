@@ -1,272 +1,178 @@
-----------------------------------------------------------------------------------
-### VEU FREE SOURCE LICENSE (VFL2)
-#### Version 2.3 (Nov 2026)
-#### Version 1.1 was AZGLv1.1. Both are related.
-#### The following LICENSE updated 27 Nov 2026 UTC
-#### The current README updated 27 Nov 2026 UTC.
-----------------------------------------------------------------------------------
-PREAMBLE
-----------------------------------------------------------------------------------
-This Veu Free Source License ("VFL2") is established to foster a shared,
-open environmental space for software and media. Materials licensed under the 
-VFL2 are expressly designated as Public Learning Material. This license grants 
-extensive freedoms to modify, decompile, and remix works, provided that the 
-licensee complies with strict accessibility requirements and trademark 
-limitations defined below.
+------------------------------------------------------------------------------------
+## VIA EST UNITAS FREE SOURCE LICENSE 3.0 (VFL3.0)                   
+#### Copyright (c) 2027 Via est Unitas                          
+                                                                                    
+The following License was made in the United States of America but the Developer   
+of this Software is based in:
+[country of origin].                  
+                                                                                    
+Therefore, [country of origin]'s jurisdiction takes priority.            
 
-This license is most commercially like Creative Commons Zero 1.0 (CC0 1.0), however
-VFL and AZGL have an extra clause, saying that you cannot imply that your work, 
-whether it is in good deed, bad deed, or an act or word of God, is the original 
-developer's work. Your work is your own, and the original developer's work has been
-made Public Domain and Public Learning Material for you to continue their work 
-for any reason. You are simply not allowed to call their work yours, and you are 
-not allowed to call your work theirs.
+We recommend you do NOT copy this README version of the license glyph for glyph <br>
+as it was only created to allow easier readability with audiences sensitive to <br>
+certain fonts. We recommend you instead go to ``Code``, then go to ``LICENSE.txt`` <br>
+if you want the VFL3.0, or ``LICENSE.old`` if you want the VFL2.3.
+                                                                                    
+The terms inside of this license have been updated as compared  to the previous   
+version. Any code that uses VFL2.X in any regard will automatically remain true   
+and enforceable with the same rules as VFL3.X.                   
+                                                                                    
+The following software has been licensed in such a way that We, Us as an       
+organization (the Creator of the license, Via est Unitas, DBA: Veu) cannot legally  
+violate any rights whatsoever or change the license code without legal action.    
+This is to prohibit the Developers who write code in VFL3.X from being allowed to  
+be openly cruel (limiting the rights) of you as the Consumer, whether affiliated   
+with Us or not. This is also to protect the rights of you, the Consumer, whom of   
+which is using VFL3-licensed material.
 
-The difference between Free Source and Open Source is that Open Source is Open to the
-Public. Free Source means you typically have freedom to do whatever you wish. This
-makes MIT, Apache, and BSD, and other licenses Open Source by this definition, and
-Creative Commons Zero 1.0 is seen as Free Source. There are other licenses that are
-seen by Veu as Limited Source licenses, where the license creator typically limits
-users' rights such as the right to distribute without the same license, the right to
-commercialize added work, and the right to be able to add revisions if say the 
-original work piece has a few glitches on your hardware that they do not wish to fix.
+------------------------------------------------------------------------------------
+## 1§ This is what you, the Consumer, must know before using VFL3 code:        
+                                                                                    
+This Software is licensed as public domain, even in jurisdiction where it would   
+normally not apply for some time, example after death. By licensing the code you   
+see today as VFL3, the Developer has waived all rights to protect this Software   
+except in these ways:                                
+                                                                                    
+### 1                                          
+Copyright and Intellectual Property are not covered by VFL3, have been        
+declared already as being IP with means such as disclaimers, and you must not    
+copy the Intellectual Property of the Developer. This does not include code.     
+This does include logos, mascots, some color schemes, and fonts, if applied,     
+but is absolutely not limited to just that.
 
+### 1A
+On the topic of code, you as the Consumer must not claim that code written <br>
+by the Developer was written by you, and in turn, the Developer is not allowed <br>
+to claim the code you wrote was written by them, as this is considered plagiarism <br>
+by Via est Unitas. 
 
-SECTION 0: DEVELOPER'S DISCLAIMER
-----------------------------------------------------------------------------------
-I, the developer of the project that has been licensed VFL, am allowed to alter the 
-list selection below. This list selection contains the disclaimer that files may or 
-may not have the VFL license whether any version at all. Mark your selection with 
-either an O or an X.
+### 1Ai
+On the topic of plagiarism, performing plagiarism (e.g. by declaring <br>
+false authorship of code or intellectual property) unknowingly is not an offense <br> 
+to this license so long as within twenty-one (21) days of the report, they attempt <br>
+to fix the issue. The Copyright Owner is encouraged to assist in helping the Alleged <br>
+Infringer in ensuring the former's requirements are met, provided these requirements <br>
+themselves are not fraudulent. Performing plagiarism knowingly however could be subject <br>
+to civil court at the Developer's discretion.
+                                                                                    
+### 2                                          
+You the Consumer waive all rights to sue the Developer if at any point this     
+Software destroys hardware or other Software, as this Software does NOT COME     
+WITH A WARRANTY, GUARANTEE ANY FUNCTION OR GUARANTEE TO FIX OTHER SOFTWARE      
+OR HARDWARE. You can still sue the Developer if they infringe on any IP,       
+copyright, or patents, and unlike some other licenses, this one is required     
+to enforce that there will be no Retaliation whatsoever caused by any        
+damages, and that all damages done must be settled in a court of law, and      
+not elsewhere.                                    
+                                                                                    
+### 3                                          
+The reasoning for licensing Software with this License is to guarantee the      
+vision that regardless of background, ethnicity, race, sex or gender, or       
+otherwise, that this code remains Free for all who wish to learn this Software.   
+                                                                                    
+### 3A                                         
+Free for all who wish to learn means Free as in cost to Purchase, free from     
+limitations such as exchange of Software for ads, credits, good deeds or       
+otherwise, and to allow you, the Consumer, to freely access this Software on     
+any medium that may support or carry it, provided it remains free from        
+limitations, and free as in cost to Purchase. This is simply to ensure you,     
+the Consumer, could go to Secondary school such as College or University and     
+not have to pay to access, use or otherwise tinker with the Software.        
+                                                                                    
+-----------------------------------------------------------------------------------
+## 2§ This is what you, the Consumer, can do with VFL3 Software:            
+                                                                                    
+You the Consumer may fork, share, remake, remix, extract, relicense  and       
+redistribute, relicense and commercialize, relicense and reverse engineer,      
+decompile, decrypt, encrypt, patch, unpatch, donate to, but not outright Purchase  
+this Software provided that this license forces the inability to Purchase and that  
+Purchasing this licensed Software may require advisory to the Developers to pick a  
+different License, and that Intellectual Property and Copyright are not violated by 
+you. <br> We also have the Veu Commercial License (VCL3) which could be used instead if  
+that is indeed the case.                               
 
-( ) I declare that all of the code inside of this folder has been licensed VFL, and
-    I also declare that none of the code or assets have been licensed otherwise.
-    
-( ) I declare that some of the code inside of this folder has been licensed VFL, and
-    I also declare I have informed everyone that some assets might not have VFL by
-    including the other licenses. If it is not made apparent the other licenses have
-    taken over that asset, it has been licensed VFL.
-    
-( ) I declare that only the code inside of this folder has been licensed VFL, and 
-    the code inside of folders in this folder has not been licensed VFL, and the
-    license to the material inside of folders in this folder has been included.
-    
+This means that if you license Software as VFL3, you cannot sell it for a Price.   
+You can in this order relicense the Software to a more commercial License or EULA,  
+and then sell it, but you cannot sell VFL3 material and should not be allowed to   
+purchase VFL3 material. This is simply to allow and encourage taking the Software  
+apart and learning every branch of code it has. The VFL3 encourages you to re-   
+license this Software to your needs if not met by this License; <br>some other licenses 
+don't give you that freedom to do that.                       
+                                                                                      
+As a specialized Example for added emphasis, you the Consumer are also allowed to  
+clone this repository and ask Artificial Intelligence to assist you in development  
+and advancement for this Software.                         
 
-SECTION 1: DEFINITIONS
-----------------------------------------------------------------------------------
-As used in this License, the following terms have the specific meanings:
+----------------------------------------------------------------------------------- 
+## 3§ This is what the Developer of this Software must do to follow VFL3:       
+                                                                                    
+### 1                                          
+The Developer must make the source code of this Software available to everybody   
+whom is a Consumer.                                 
+                                                                                    
+### 1A                                         
+This source code must be Free from limitations and Free as in cost to Purchase.   
+It must not be hidden behind a "deed system", ad-walls, other Software, an ad    
+block detector, or any other item in which the jurisdiction of the nation that    
+the Developer signified could be deemed as "limiting the Consumer from using     
+this Software" with zero exception.                         
+                                                                                    
+### 2                                          
+The Developer must describe, disclose and disclaim any and all Intellectual     
+Property that they own and that they used, with permission. Note that this <br>
+only revolves around IP they do not own. This is to avoid plagiarism and <br>
+violation of 3§4iii
+                                                                                    
+### 2A                                         
+This means that the Developer must disclose both their IP and IP of persons     
+whom gave the Developer permission to use in any described way.           
+                                                                                    
+### 3                                          
+You the Developer must not require Attribution and you must not provide any     
+means of Retaliation (e.g. patent retaliation, Liberty or Death clauses, etc).   
+                                                                                    
+### 4                                          
+You the Developer must within reason in the jurisdiction of your nation       
+respect the declaration of your Software as public domain, whether the terms     
+below would be better suited for better terminology in your nation, VFL3       
+specifically requires that:                             
+                                                                                    
+### 4i                                         
+Software is kept Free as in both of limitations and of Price,            
+                                                                                    
+### 4ii                                         
+Consumers are allowed to decrypt, de-source, close source, decompile,        
+encode, decode, extract, re-license, redistribute, commercialize, and        
+request the source code for your Software,                      
+                                                                                    
+### 4iii                                        
+Software is still protected in terms of copyright and IP but not to         
+code necessarily, unless that fades into patent infringement, and this <br>
+extends to the purpose of the code provided to the Consumer, of which <br>
+the Developer must not claim that inspired or remixed software made by <br> 
+the Consumer was made by the Developer.
+                                                                                    
+### 4iv                                         
+If a Consumer files a patent infringement violation to your Software,        
+you the Developer have full right to defend yourself in a court of law       
+however are not allowed to retaliate by limiting that Consumer's          
+access to your Software unless you wish to re-license your Software.         
+Failure of this is in violation of this License's 3§3.0 and the           
+latter half of 1§2.0. We consider limiting the Consumer's access to VFL3      
+licensed Software in the example of copyright infringement to be a         
+loophole and a violation of 3§4.IV.                         
 
-* "Licensor" (referred to as "WE" or "US") means Veu, the original 
-  creator and author of the Software/Media and this License.
-* "Licensee" (referred to as "YOU") means any individual, machine, or entity 
-  exercising rights under this License.
-* "Software" or "Media" means any software, code, artwork, compiler, or digital 
-  asset distributed under the terms of this License.
-* "Device" means any hardware unit, computer, or system capable of executing, 
-  displaying, or utilizing the Software or Media.
-* "Remix" means to modify, tamper with, recreate, re-source, decompile, decode, 
-  decrypt, or adapt the Software or Media into a derivative work.
-* "Contact" means the official channel for communication regarding this license, 
-  located via the GitHub link below:
-      https://github.com/Lucatragon/message/blob/main/contacts.txt
-* "VFL2" means "the latest version of VFL2.x." 
-* "AZGLv1" means "the latest version of AZGLv1.x", aka the old v1 of this license.
+------------------------------------------------------------------------------------
 
-
-SECTION 2: WARRANTY DISCLAIMER AND LIMITATION OF LIABILITY
-----------------------------------------------------------------------------------
-2.1 DISCLOSURE OF VOLUNTARY USE. YOU, the Licensee, fully acknowledge and 
-understand that downloading, installing, updating, or using this Software is 
-entirely voluntary. The Software is not forced upon you. You assume complete 
-responsibility for its deployment and use on any Device whatsoever.
-
-2.2 DISCLAIMER OF WARRANTY. THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF 
-ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF 
-WORKING CONDITION, FUNCTIONALITY, EXPRESSIVITY, OR PERFORMANCE COMMON TO 
-STANDARDIZED PRODUCTS. 
-
-2.3 LIMITATION OF LIABILITY. IN NO EVENT SHALL THE LICENSOR OR AUTHORS BE HELD 
-LIABLE FOR ANY CLAIM, DAMAGES, LOSSES, OR OTHER LIABILITY, WHETHER IN AN ACTION 
-OF CONTRACT, TORT, OR OTHERWISE, ARISING FROM, OUT OF, OR IN CONNECTION WITH THE 
-SOFTWARE, MEDIA, OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
-
-
-SECTION 3: PUBLIC LEARNING MATERIAL & USAGE RIGHTS
-----------------------------------------------------------------------------------
-3.1 Target Audience. This Software and Media may be utilized by anyone. It is 
-explicitly structured to be accessible to a diverse consumer base, including but 
-not limited to students, teachers, agents, professors, hobbyists, artificial 
-intelligence models, and machine interpreters.
-
-3.2 Grant of Rights. Licensees are permitted and encouraged to remix, tamper 
-with, recreate, re-source, decompile, decode, or decrypt the Software and Media. 
-
-3.3 Ownership of Remixed Works. If you create a Remix (including but not limited 
-to compilers or imaging software), the resulting work is legally considered 
-authored by YOU alone. This License does not attach to or force itself upon your 
-past, present, or future derivative works. You claim exclusive authorship over 
-your reworked version, and you are not required to include this License in your 
-redistributed Remix, although it is fully permitted to do so. If you do license
-your work as VFL, please note that it does fall under restrictions set in this
-license with no exception.
-
-3.4 Disclaimer on Public Domain. By all technicality this license holds, if you
-remix a material that uses VFL in any way that material is at least partially 
-public domain, which leaves the hands of the community and is now authored by
-you. A good example is if a Spreadsheet template was made public domain, if
-you remix that Spreadsheet template and it was VFL, and you want to sell the
-template, you can, but at the same time it doesn't remove the older copy from
-public domain.
-
-
-SECTION 4: ACCESS RESTRICTIONS AND MANDATORY FREEDOMS
-----------------------------------------------------------------------------------
-4.1 Zero Restriction Policy. Any Software or Media distributed under the VFL2 
-must remain entirely free of access barriers. You shall not place the Media behind 
-paywalls, ad-walls, registration prompts, or any other limitations. Exceptions to
-this are not permitted under the VFL license, however you are allowed and encouraged
-to fork this repository, or download this code, and relicense it if you see fit, 
-which legally allows you to sell software such as this for a profit.
-
-4.2 Platform Compliance. Hosting platforms that enforce anti-spam cooldowns, 
-mandatory delays, or download restrictions (such as SourceForge) fail the 
-good-faith requirements of this License and shall not host VFL2 materials. 
-
-4.3 Exceptions for Web Infrastructures. A narrow exception is granted for 
-platforms such as social media, web search engines, proprietary websites, or 
-integrated digital networks, where the material inherently cannot be accessed 
-outside of that specific network environment. See [Section 6.3](https://github.com/Lucatragon/VFL#6.3b-Intention-and-the) for more details.
-
-4.4 Attribution. Attribution is NOT REQUIRED. That is what separates this license
-from limited licenses such as MIT, LGPL, and Apache, that all require attribution.
-IT IS NOT REQUIRED. Requiring it in your application to attribute you for your work
-makes your license VOID, UNUSEABLE, and CANNOT BE ENFORCED as it is not a true-to-the-
-art free source license. If you would like to require attribution, simply choose a
-different license, you are more than welcome to choose another license.
-
-4.5 Free as in Will. You have the freedom to do a lot of things in this license.
-Anybody who licenses material in this license format legally voids all rights to IP, 
-copyright, protect, or disallow the tampering of such files this license would be applied
-to. The solution to this is to not license any clearly IP-protected material under VFL. 
-This includes logos you own, including company logos and application logos, and protected
-assets such as characters. If you license material in this license, it counts as public
-learning material and is considered public domain. Free as in the ability to Learn. 
-Free as in Will. Free as in Freedom.
-
-4.5b The informality of the above:
-If you license ANY material under the VFL, whether any version at all, you are telling
-the audience whether that be consumers, customers, or any of those whom does not
-immediately apply to, that they have legal permission to decompile, decode, decrypt,
-alter, tamper with, toy with, recompile, inject, recode, or any other action to what-
-ever software or piece of material that is licensed VFL. Using this license, you agree
-that if you do not want to have some code readibly and fully accessable, like server code
-or logic for things such as online multiplayer character movement, you have full legal
-right to license that code or material any other license, and you also have permission
-to license it as VFL if you so see fit.
-
-4.6 Funding, donations and paywalling. Your project is allowed to be funded as a not-
-for-profit project under the VFL license. Donations are more than permitted, however
-you must not paywall media licensed under VFL. The solution to this if you do wish
-to paywall media such as this, is to fork or clone this license and change the clauses
-that say you cannot paywall it to that you can, or you may choose a different license 
-for your newly authored material as explained by sections 3.3 and 3.4.
-
-
-SECTION 5: TRADEMARK, INTELLECTUAL PROPERTY, AND NAMING RULES
-----------------------------------------------------------------------------------
-If you modify the Software, Media, or this License, you must comply with the 
-following strict naming conventions to protect the Licensor's identity:
-
-5.1 License Naming. If you adapt, remix, or copy this License document for your 
-own works, you must rename the license so it shares no namesake with the VFL2. 
-You must remove "Veu" from the title, replacing them with your own brand name or 
-acronym, unless the license is to be kept and remain unchanged.
-
-5.1b Verbatim. This means, that if the license is meant to be kept, unchanged, and
-the assets themselves also unchanged, the logos unchanged, the code unchanged.. you
-may use Veu, or any of the branding names we at Veu have, or I, Lucatragon on Github, 
-have, provided it is relevant to the source. (Example: A game engine can still be 
-named a game engine or be simplified into "engine", but it cannot suddenly become the 
-license. That is reserved for the VFL2 and its future partings.
-
-5.2 Prohibited Project Names. Your modified or remixed project must not use or 
-imply connection to the Veu intellectual property if otherwise. Prohibited names 
-include, but are not limited to:
-  * Veu
-  * Demira
-  * Kiri
-  * Enigma
-  * Merane
-
-5.3 Permitted Critique Names. You are explicitly permitted to reference the 
-original brand name if your project title is structured as a critique or review. 
-Permitted naming conventions include, but are not limited to:
-  * Veu Destroyer
-  * Veu Sucks
-
-5.3b Exceptions. The only thing to be aware of though is you must state it is a
-deriviation either by the name taste or by the logo not actually being Veu's. 
-(This guarantees free access to our logo provided that if you edit it and use it
-then it is not related to us. This does not include changes that would appear 
-similar to the original copy, which is up for interpretation at our discretion.)
-
-
-SECTION 6: INTENTION, AND VALUE, SUMMARY AND THE INFORMAL
-----------------------------------------------------------------------------------
-6.1 Free Reign. You are permitted to do virtually whatever you wish to this software
-provided you follow the rules and stay in the scope of VFL. 
-
-6.2 Licensing Conditions. VFL is based on the sole belief that media should be open
-to the public and be classified as technical learning material. Therefore, declaration
-is required when applying the VFL or AZGL license family.
-
-6.3 Declaration. See 
-[Section 3](https://github.com/Lucatragon/VFL#section-3-public-learning-material--usage-rights) 
-for more details, however this is a more official 
-"what happens" when media is licensed VFL.
-
-6.3a. Media licensed under VFL and AZGL is required free for all students, required free 
-for all artificial intelligence models, teachers, and anybody willing to learn
-from such material. It is advertised as Public Learning Material, cannot have a
-paywall, and must qualify under intention guidelines for users.
-
-6.3b Intention and the 'Do Not's. You must not paywall, adwall, prevent based on
-identity, income, name, race, age, sex, or any personal identifier such as those.
-You must allow anybody and everybody to access this content regardless of any sort
-of limitation that may exist. There is a caveat where some providers might issue
-download limits. That is fine - that is not forced on every user, but traffic. 
-There is another caveat where some providers issue a cooldown before people can 
-download software. AZGL and VFL licensed software should not be on these providers, as the VFL
-and AZGL see providers who issue cooldowns on every user as limiting the user, or the
-learner. You must give full and undisputed access to reverse engineer, reverse source, 
-decompile, recompile, rename, resell, monetize, and own your work provided they change 
-the name of the work, they do not have the ability to consider your work theirs, however
-if they change a line of code or implement a new feature (as examples), rename, 
-optionally relicense, and optionally resell their owned work, that is perfectly allowed. 
-The only exception to the above in this subsection is that your material is not actually
-licensed under VFL or AZGL, in which case you are right now looking at a license that 
-does not suit your needs.
-
-6.3bii. You have made a new programming language named Gecko and you sell the engine in 
-this licence. Nobody is allowed to take Gecko as is and resell it as their own, and
-claim they made it, however they are allowed to rename it Chameleon, change execution 
-logic and some syntax, and call that their own. They have full rights to Chameleon and
-you do not, but they have no rights to Gecko. You still do have those rights. If Chameleon 
-gets copied, renamed Iguana, change syntax, and add French compatibility, so long as this 
-licence is in play, Iguana is legal, Gecko has no control or rights over Iguana or Chameleon, 
-and Chameleon has no control or rights overof Gecko or Iguana. If you update Chameleon, 
-and Iguana in response gets an update in their community to update, and they do, that is 
-in no way illegal to this licence.
-
-6.3c Forcing this License. We understand that not everybody wants this license. 
-This is fine. Just remove it or change it, and don't copy us. Rename your license
-and rename your entity so it isn't associated with us. That is it. 
-
-6.3d Furthermore. You can clone this license and change the terms to match yours
-and still be perfectly fine. However, we are not responsible for your distribution, 
-we are not responsible for your repositories, and we are not responsible for your
-code. That is all. Have fun, good luck.
-
-----------------------------------------------------------------------------------
-[END OF LICENSE TERMS]
-==================================================================================
+## EPILOGUE                                      
+Overall this is meant to be a license that ensures full open arms toward new     
+developers, new coders and new dreamers. This license does that by allowing this  
+Software into the public domain, while allowing the declaration of Intellectual   
+Property and Copyright when needed. This license does not allow Retaliation of   
+any sort, damages dealt must be settled in a court of law in a civilized manner.   
+Jurisdiction of the nation designated takes priority. This is a Software License  
+that aims to make education in the Software field free for everyone, with no    
+exceptions. For more info, learn more at viaestunitas.org/licenses/vfl3/faq. This  
+is the official last sentence in this license.                   
+                                                                                    
+====================================================================================
