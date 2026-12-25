@@ -24,9 +24,9 @@ organization (the Creator of the license, Via est Unitas, DBA: Veu) cannot legal
 TABLE OF CONTENTS                                                        LINE NUMBER
 
 1 Consumer Duties   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .     33
-2 Consumer Abilities    .   .   .   .   .   .   .   .   .   .   .   .   .   .     73
-3 Developer Duties  .   .   .   .   .   .   .   .   .   .   .   .   .   .   .     98
-E End of License    .   .   .   .   .   .   .   .   .   .   .   .   .   .   .    167
+2 Consumer Abilities    .   .   .   .   .   .   .   .   .   .   .   .   .   .     89
+3 Developer Duties  .   .   .   .   .   .   .   .   .   .   .   .   .   .   .    114
+E End of License    .   .   .   .   .   .   .   .   .   .   .   .   .   .   .    185
 
 ====================================================================================
                                                                                     
@@ -43,6 +43,22 @@ E End of License    .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   
    copy the Intellectual Property of the Developer. This does not include code.     
    This does include logos, mascots, some color schemes, and fonts, if applied,     
                     but is absolutely not limited to just that.                     
+
+                                         1A                                         
+     On the topic of code, you as the Consumer must not claim that code written      
+   by the Developer was written by you, and in turn, the Developer is not allowed    
+  to claim the code you wrote was written by them, as this is considered plagiarism  
+                                 by Via est Unitas.                                  
+                                 
+                                         1Ai                                         
+        On the topic of plagiarism, performing plagiarism (e.g. by declaring         
+  false authorship of code or intellectual property) unknowingly is not an offense   
+ to this license so long as within twenty-one (21) days of the report, they attempt  
+to fix the issue. The Copyright Owner is encouraged to assist in helping the Alleged 
+Infringer in ensuring the former's requirements are met, provided these requirements 
+themselves are not fraudulent. Performing plagiarism knowingly however could be subject
+                    to civil court at the Developer's discretion.                    
+
                                                                                     
                                          2                                          
     You the Consumer waive all rights to sue the Developer if at any point this     
@@ -135,10 +151,13 @@ clone this repository and ask Artificial Intelligence to assist you in developme
                     request the source code for your Software,                      
                                                                                     
                                         4iii                                        
-        Software is still protected in terms of copyright and IP but not to         
-         code necessarily, unless that fades into patent infringement, and          
-                                     finally,                                       
-                                                                                    
+        Software is still protected in terms of copyright and IP but not to              
+       code necessarily, unless that fades into patent infringement, and this        
+        extends to the purpose of the code provided to the Consumer, of which        
+       the Developer must not claim that inspired or remixed software made by        
+      the Consumer was made by the Developer. This is subject to the Consumer        
+          Duty 1§1A and 1§1Ai, which you the Developer also have to follow. 
+          
                                         4iv                                         
        If a Consumer files a patent infringement violation to your Software,        
        you the Developer have full right to defend yourself in a court of law       
